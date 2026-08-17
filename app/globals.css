@@ -49,7 +49,20 @@ body {
 }
 
 .fixed-background {
+  inset: 0;
   z-index: 0;
+  width: 100vw;
+  transform: none;
+  background: linear-gradient(
+    180deg,
+    #790606 0%,
+    #8f1b1c 12%,
+    #ae5051 30%,
+    #ce7f81 50%,
+    #e2a6a7 68%,
+    #f1cccd 86%,
+    #fff4f4 100%
+  );
 }
 
 .fixed-header {
@@ -60,9 +73,12 @@ body {
   pointer-events: none;
 }
 
-.fixed-background__artwork,
+.fixed-background__artwork {
+  display: none;
+}
+
 .fixed-header__artwork {
-  object-fit: contain;
+  object-fit: cover;
   object-position: top center;
   transform: scale(0.985);
   transform-origin: top center;
